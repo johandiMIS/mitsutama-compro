@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "audio-analyzer-calibration",
+  "title": "Audio Analyzer Calibration",
+  "seoDescription": "Mitsutama Indo Teknik provides Audio Analyzer Calibration services to verify and ensure the measurement accuracy, performance, and reliability of audio…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Calibration",
+          "title": "Audio Analyzer Calibration",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Audio Analyzer Calibration services to verify and ensure the measurement accuracy, performance, and reliability of audio analysis instruments used in acoustic testing, audio engineering, and research applications.",
+            "Our calibration services evaluate key audio measurement parameters, including frequency response, amplitude, distortion, signal-to-noise ratio, and harmonic analysis. These services help ensure accurate signal measurements, consistent test results, and reliable audio performance assessments in accordance with applicable international standards."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/10f1bc03-4a93-4225-b21b-b194b87d3641.webp",
+            "alt": "Audio Analyzer Calibration"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

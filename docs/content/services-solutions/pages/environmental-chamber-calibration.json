@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "environmental-chamber-calibration",
+  "title": "Environmental Chamber Calibration",
+  "seoDescription": "Mitsutama Indo Teknik provides Environmental Chamber Calibration services to verify and ensure the accuracy, stability, and uniformity of temperature and…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Calibration",
+          "title": "Environmental Chamber Calibration",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Environmental Chamber Calibration services to verify and ensure the accuracy, stability, and uniformity of temperature and humidity conditions within environmental testing chambers.",
+            "Our calibration services evaluate chamber performance across various operating conditions, including temperature distribution, humidity control, and environmental stability. These services help ensure reliable testing conditions, consistent test results, and compliance with applicable international standards."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/5a8395e9-ff85-4ac5-97ce-d28e925e7ce1.webp",
+            "alt": "Environmental Chamber Calibration"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

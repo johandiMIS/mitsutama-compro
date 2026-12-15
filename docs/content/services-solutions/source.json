@@ -1,0 +1,136 @@
+{
+  "services": [
+    {
+      "group": "Testing and Certification",
+      "name": "Dyno Testing",
+      "text": "Mitsutama Indo Teknik provides Dyno Testing services to evaluate and validate the performance of mechanical and rotating equipment under controlled operating conditions.\n\nOur testing services help measure key performance parameters such as torque, rotational speed (RPM), power output, and efficiency. The results provide reliable data for performance evaluation, product development, troubleshooting, and quality assurance."
+    },
+    {
+      "group": "Testing and Certification",
+      "name": "Brake Testing",
+      "text": "Mitsutama Indo Teknik provides Brake Testing services to evaluate and validate braking system performance under various operating conditions.\n\nOur testing solutions measure key parameters such as braking force, stopping distance, braking angle, deceleration, and response time. These measurements help ensure braking efficiency, safety, reliability, and compliance with performance requirements."
+    },
+    {
+      "group": "Testing and Certification",
+      "name": "PV Testing and Certification",
+      "text": "Mitsutama Indo Teknik provides Photovoltaic (PV) Testing and Certification services to evaluate the performance, safety, and reliability of solar photovoltaic modules and systems.\n\nOur testing solutions support the assessment of electrical characteristics, power output, efficiency, and environmental durability under various operating conditions. These services help manufacturers, developers, and research institutions verify product quality, ensure compliance with applicable international standards, and improve overall system performance."
+    },
+    {
+      "group": "Testing and Certification",
+      "name": "Battery Testing and Certification",
+      "text": "Mitsutama Indo Teknik provides Battery Testing and Certification services to evaluate the performance, safety, reliability, and durability of battery cells, modules, and complete battery packs.\n\nOur testing solutions cover electrical performance, charging and discharging characteristics, thermal behavior, and safety assessments under various operating conditions. These services support product development, quality assurance, and compliance with applicable international standards, particularly for Electric Vehicle (EV) and energy storage applications."
+    },
+    {
+      "group": "Testing and Certification",
+      "name": "Aero Dynamic Testing and Certification",
+      "text": "Mitsutama Indo Teknik provides Aerodynamic Testing and Certification services to evaluate airflow characteristics, aerodynamic performance, and system efficiency under controlled testing conditions.\n\nOur testing solutions support the measurement and analysis of airflow velocity, air pressure, drag force, lift force, and aerodynamic behavior. These services help engineers, manufacturers, and research institutions validate product designs, optimize performance, and ensure compliance with applicable industry standards."
+    },
+    {
+      "group": "Testing and Certification",
+      "name": "Bridge Testing and Certification",
+      "text": "Mitsutama Indo Teknik provides Bridge Testing and Certification services to evaluate the structural integrity, load-bearing capacity, safety, and long-term performance of bridges and related infrastructure.\n\nOur testing solutions utilize advanced sensors and data acquisition systems to monitor structural behavior under static and dynamic loading conditions. Key parameters such as strain, stress, displacement, vibration, acceleration, and deflection are measured and analyzed to support structural assessment, safety evaluation, and maintenance planning."
+    },
+    {
+      "group": "Calibration",
+      "name": "EVSE Calibration",
+      "text": "Mitsutama Indo Teknik provides EVSE Calibration services to verify the measurement accuracy, electrical performance, and operational reliability of Electric Vehicle (EV) charging equipment.\n\nOur calibration solutions focus on evaluating critical electrical parameters such as voltage, current, power, energy consumption, and charging efficiency. These services help ensure measurement accuracy, reliable charging performance, and compliance with applicable industry standards."
+    },
+    {
+      "group": "Calibration",
+      "name": "Battery Test Calibration",
+      "text": "Mitsutama Indo Teknik provides Battery Test Calibration services to verify and ensure the measurement accuracy, reliability, and performance of battery testing equipment and measurement systems.\n\nOur calibration solutions cover critical electrical parameters such as voltage, current, power, and energy measurement across battery testing applications. These services help maintain measurement accuracy, ensure consistent test results, and support quality assurance in battery research, development, and manufacturing."
+    },
+    {
+      "group": "Calibration",
+      "name": "Caliper Calibration",
+      "text": "Mitsutama Indo Teknik provides Caliper Calibration services to verify and ensure the measurement accuracy, precision, and reliability of calipers used in industrial, manufacturing, and quality control applications.\n\nOur calibration services cover dimensional measurement verification across various measuring ranges and measurement points. These services help minimize measurement errors, maintain product quality, and ensure reliable inspection results in accordance with applicable metrology standards."
+    },
+    {
+      "group": "Calibration",
+      "name": "Torque Wrench Calibration",
+      "text": "Mitsutama Indo Teknik provides Torque Wrench Calibration services to verify and ensure the accuracy, reliability, and consistency of torque measurement tools used in industrial, automotive, and manufacturing applications.\n\nOur calibration services evaluate torque output accuracy across various measurement ranges and operating points. These services help ensure proper fastening performance, prevent over-tightening or under-tightening, and maintain product quality, operational safety, and compliance with applicable standards."
+    },
+    {
+      "group": "Calibration",
+      "name": "Environmental Chamber Calibration",
+      "text": "Mitsutama Indo Teknik provides Environmental Chamber Calibration services to verify and ensure the accuracy, stability, and uniformity of temperature and humidity conditions within environmental testing chambers.\n\nOur calibration services evaluate chamber performance across various operating conditions, including temperature distribution, humidity control, and environmental stability. These services help ensure reliable testing conditions, consistent test results, and compliance with applicable international standards."
+    },
+    {
+      "group": "Calibration",
+      "name": "Shaker Calibration",
+      "text": "Mitsutama Indo Teknik provides Shaker Calibration services to verify and ensure the accuracy, performance, and reliability of vibration testing systems used in industrial, automotive, aerospace, and research applications.\n\nOur calibration services evaluate critical vibration parameters, including acceleration, displacement, velocity, frequency, and vibration amplitude. These services help ensure accurate test conditions, consistent measurement results, and reliable vibration testing performance in accordance with applicable international standards."
+    },
+    {
+      "group": "Calibration",
+      "name": "Sound Level Meter Calibration",
+      "text": "Mitsutama Indo Teknik provides Sound Level Meter Calibration services to verify and ensure the measurement accuracy, reliability, and performance of sound level measurement instruments used in industrial, environmental, and occupational safety applications.\n\nOur calibration services evaluate key acoustic parameters, including sound pressure level, frequency response, and measurement accuracy across different sound levels and frequency ranges. These services help ensure reliable noise assessments, maintain measurement consistency, and support compliance with applicable international standards."
+    },
+    {
+      "group": "Calibration",
+      "name": "Microphone Calibration",
+      "text": "Mitsutama Indo Teknik provides Microphone Calibration services to verify and ensure the accuracy, sensitivity, and reliability of measurement microphones used in acoustic testing, noise monitoring, and sound analysis applications.\n\nOur calibration services evaluate key microphone characteristics, including sensitivity, frequency response, and sound pressure level performance across various frequency ranges. These services help maintain measurement accuracy, ensure consistent acoustic test results, and support compliance with applicable international standards."
+    },
+    {
+      "group": "Calibration",
+      "name": "Audio Analyzer Calibration",
+      "text": "Mitsutama Indo Teknik provides Audio Analyzer Calibration services to verify and ensure the measurement accuracy, performance, and reliability of audio analysis instruments used in acoustic testing, audio engineering, and research applications.\n\nOur calibration services evaluate key audio measurement parameters, including frequency response, amplitude, distortion, signal-to-noise ratio, and harmonic analysis. These services help ensure accurate signal measurements, consistent test results, and reliable audio performance assessments in accordance with applicable international standards."
+    },
+    {
+      "group": "Calibration",
+      "name": "Ocilloscope Calibration",
+      "text": "Mitsutama Indo Teknik provides professional oscilloscope calibration services to ensure accurate, reliable, and consistent measurement performance. Our calibration service covers various types of oscilloscopes, including digital and analog oscilloscopes, helping verify their measurement accuracy and operational performance.\n\nThe calibration process includes verification of vertical accuracy, horizontal timebase accuracy, frequency response, bandwidth, rise time, trigger performance, and waveform measurements. These procedures help ensure that your oscilloscope delivers reliable results for testing, troubleshooting, research, and industrial applications."
+    },
+    {
+      "group": "Calibration",
+      "name": "AC/DC Source and Load Calibration",
+      "text": "Mitsutama Indo Teknik provides professional calibration services for AC and DC power sources and electronic loads to ensure accurate, reliable, and consistent electrical measurements. Our services cover various types of programmable power supplies, AC/DC sources, and electronic loads used in industrial, laboratory, research, and testing applications.\n\nThe calibration process includes verification of voltage, current, power, frequency, and load measurement accuracy to ensure that the equipment operates within its specified performance limits. This helps maintain measurement reliability, improve testing accuracy, and support quality assurance."
+    }
+  ],
+  "solutions": [
+    {
+      "group": "Standard Compliance",
+      "name": "IEC 62133",
+      "text": "IEC 62133 is the primary international safety standard for portable rechargeable cells and battery packs, ensuring they remain safe under both normal operation and reasonably foreseeable misuse.\nA complete testing solution evaluates batteries across four core areas:\n• Electrical Safety\n• Thermal Abuse\n• Mechanical Integrity\n• Insulation & BMS Verification"
+    },
+    {
+      "group": "Standard Compliance",
+      "name": "IEC 62619",
+      "text": "IEC 62619 is the international safety standard for secondary lithium cells and batteries used in industrial applications—including stationary energy storage systems (ESS), forklifts, golf carts, automated guided vehicles (AGVs), and marine equipment.\nIEC 62619 addresses higher-capacity, high-power industrial battery systems through four key testing pillars:\n• Electrical Abuse\n• Thermal Abuse & Propagation\n• Mechanical Integrity\n• Functional Safety & BMS Verification"
+    },
+    {
+      "group": "Standard Compliance",
+      "name": "UN 38.3",
+      "text": "UN 38.3 is the mandatory United Nations safety testing standard that all lithium metal and lithium-ion cells and batteries must pass before they can be legally transported globally by air, sea, rail, or road.\nOutlined in Section 38.3 of the UN Manual of Tests and Criteria, the certification requires batteries to undergo eight sequential environmental, mechanical, and electrical tests (T.1 through T.8) to simulate real-world shipping hazards:\n• T.1 – Altitude Simulation\n• T.2 – Thermal Test\n• T.3 – Vibration\n• T.4 – Shock\n• T.5 – External Short Circuit\n• T.6 – Impact / Crush\n• T.7 – Overcharge\n• T.8 – Forced Discharge"
+    },
+    {
+      "group": "Standard Compliance",
+      "name": "UNR 136",
+      "text": "UNR136 (UNECE Regulation No. 136) is the international type-approval safety regulation governing electric powertrains and Rechargeable Electrical Energy Storage Systems (REESS) in L-category light electric vehicles, including electric motorcycles, mopeds, scooters, three-wheelers, and quadricycles.\nDeveloped by the United Nations Economic Commission for Europe (UNECE), the regulation is divided into two main sections:\n• Part I – Vehicle High-Voltage & Functional Safety\n• Part II – REESS (Battery Pack) Safety Testing"
+    },
+    {
+      "group": "Standard Compliance",
+      "name": "UNR 100",
+      "text": "UNR100 (UNECE Regulation No. 100) is the international type-approval safety regulation governing electric powertrains and Rechargeable Electrical Energy Storage Systems (REESS) in M- and N-category electric vehicles, including passenger cars, buses, vans, and commercial trucks.\nIssued by the United Nations Economic Commission for Europe (UNECE), the regulation establishes mandatory safety requirements across two core parts:\n• Part I – Vehicle High-Voltage & Functional Safety\n• Part II – REESS (Battery Pack) Safety Testing"
+    },
+    {
+      "group": "Standard Compliance",
+      "name": "IEC 61215",
+      "text": "IEC 61215 is the international standard for the design qualification and type approval of terrestrial photovoltaic (PV) modules, verifying their long-term durability and reliability in open-air climates.\nPublished by the International Electrotechnical Commission, the standard covers both crystalline-silicon and thin-film flat-plate solar modules—focusing strictly on performance and environmental endurance rather than electrical safety.\n• Climatic & Thermal Stress\n• Solar & Electrical Degradation\n• Mechanical Load & Impact\n• Electrical & Insulation Verification"
+    },
+    {
+      "group": "Standard Compliance",
+      "name": "IEC 61730",
+      "text": "IEC 61730 is the international safety qualification standard for photovoltaic (PV) modules, designed to prevent electrical shock, fire hazards, and personal injury caused by mechanical or environmental stresses over a module's operating lifetime.\nIEC 61730 focuses strictly on fundamental construction and operational safety. Divided into two complementary parts, the standard requires modules to pass strict design and testing checks:\n• IEC 61730-1 (Requirements for Construction)\n• IEC 61730-2 (Requirements for Testing)"
+    },
+    {
+      "group": "Standard Compliance",
+      "name": "IEC 60335",
+      "text": "IEC 60335 is the international safety standard for household and similar electrical appliances, protecting users against electrical, mechanical, thermal, fire, and radiation hazards during normal operation and foreseeable misuse.\nPublished by the International Electrotechnical Commission, it applies to single-phase appliances rated up to 250 V and three-phase/other appliances rated up to 480 V (including commercial equipment used in shops, light industry, and farms). The standard is structured into two tiers:\n• IEC 60335-1 (General Requirements)\n• IEC 60335-2-X (Particular Requirements)"
+    },
+    {
+      "group": "Standard Compliance",
+      "name": "IEC 60598",
+      "text": "IEC 60598 is the international safety standard for luminaires (lighting fixtures) operating on electrical supply voltages up to 1,000 V, ensuring they protect users against electrical shock, fire, thermal hazards, and mechanical failure.\nPublished by the International Electrotechnical Commission, it applies to indoor, outdoor, and specialized lighting products (including LED, fluorescent, and HID fixtures) and is organized into two main parts:\n• IEC 60598-1 (General Requirements and Tests): Covers foundational safety criteria across all luminaires—including classification by protection against electric shock (Class I, II, and III), ingress protection (IP dust and moisture ratings), internal and external wiring, earthing provisions, creepage and clearance distances, thermal endurance, resistance to heat/fire (glow-wire and ball-pressure tests), and insulation resistance/electric strength (hipot) testing.\n• IEC 60598-2-X (Particular Requirements): Dozens of application-specific sub-standards that tailor Part 1 to distinct luminaire types—such as IEC 60598-2-1 (fixed general-purpose luminaires), IEC 60598-2-2 (recessed luminaires), IEC 60598-2-3 (road and street lighting), IEC 60598-2-5 (floodlights), and IEC 60598-2-22 (emergency lighting)."
+    }
+  ]
+}

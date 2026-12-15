@@ -1,0 +1,35 @@
+{
+  "section": "solutions",
+  "slug": "un-38-3-battery-standard-solution",
+  "title": "UN 38.3 Battery Standard Solution",
+  "seoDescription": "UN 38.3 is the mandatory United Nations safety testing standard that all lithium metal and lithium-ion cells and batteries must pass before they can be…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Standard Compliance",
+          "title": "UN 38.3 Battery Standard Solution",
+          "paragraphs": [
+            "UN 38.3 is the mandatory United Nations safety testing standard that all lithium metal and lithium-ion cells and batteries must pass before they can be legally transported globally by air, sea, rail, or road.",
+            "Outlined in Section 38.3 of the UN Manual of Tests and Criteria, the certification requires batteries to undergo eight sequential environmental, mechanical, and electrical tests (T.1 through T.8) to simulate real-world shipping hazards:"
+          ],
+          "imageSide": "right"
+        }
+      },
+      {
+        "type": "RichText",
+        "props": {
+          "body": "- T.1 – Altitude Simulation\n- T.2 – Thermal Test\n- T.3 – Vibration\n- T.4 – Shock\n- T.5 – External Short Circuit\n- T.6 – Impact / Crush\n- T.7 – Overcharge\n- T.8 – Forced Discharge"
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

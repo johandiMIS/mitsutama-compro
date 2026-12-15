@@ -1,0 +1,35 @@
+{
+  "section": "solutions",
+  "slug": "iec-62133-battery-standard-solution",
+  "title": "IEC 62133 Battery Standard Solution",
+  "seoDescription": "IEC 62133 is the primary international safety standard for portable rechargeable cells and battery packs, ensuring they remain safe under both normal…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Standard Compliance",
+          "title": "IEC 62133 Battery Standard Solution",
+          "paragraphs": [
+            "IEC 62133 is the primary international safety standard for portable rechargeable cells and battery packs, ensuring they remain safe under both normal operation and reasonably foreseeable misuse.",
+            "A complete testing solution evaluates batteries across four core areas:"
+          ],
+          "imageSide": "right"
+        }
+      },
+      {
+        "type": "RichText",
+        "props": {
+          "body": "- Electrical Safety\n- Thermal Abuse\n- Mechanical Integrity\n- Insulation & BMS Verification"
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

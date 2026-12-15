@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "pv-testing-and-certification",
+  "title": "PV Testing and Certification",
+  "seoDescription": "Mitsutama Indo Teknik provides Photovoltaic (PV) Testing and Certification services to evaluate the performance, safety, and reliability of solar photovoltaic…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Testing and Certification",
+          "title": "PV Testing and Certification",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Photovoltaic (PV) Testing and Certification services to evaluate the performance, safety, and reliability of solar photovoltaic modules and systems.",
+            "Our testing solutions support the assessment of electrical characteristics, power output, efficiency, and environmental durability under various operating conditions. These services help manufacturers, developers, and research institutions verify product quality, ensure compliance with applicable international standards, and improve overall system performance."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/e37feea7-9d31-410d-9af8-8a79b70e8585.webp",
+            "alt": "PV Testing and Certification"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

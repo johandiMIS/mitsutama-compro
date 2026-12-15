@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "dyno-testing",
+  "title": "Dyno Testing",
+  "seoDescription": "Mitsutama Indo Teknik provides Dyno Testing services to evaluate and validate the performance of mechanical and rotating equipment under controlled operating…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Testing and Certification",
+          "title": "Dyno Testing",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Dyno Testing services to evaluate and validate the performance of mechanical and rotating equipment under controlled operating conditions.",
+            "Our testing services help measure key performance parameters such as torque, rotational speed (RPM), power output, and efficiency. The results provide reliable data for performance evaluation, product development, troubleshooting, and quality assurance."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/f225e865-9ece-442b-a51d-0f3e069b11f4.webp",
+            "alt": "Dyno Testing"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

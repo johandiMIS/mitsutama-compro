@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "torque-wrench-calibration",
+  "title": "Torque Wrench Calibration",
+  "seoDescription": "Mitsutama Indo Teknik provides Torque Wrench Calibration services to verify and ensure the accuracy, reliability, and consistency of torque measurement tools…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Calibration",
+          "title": "Torque Wrench Calibration",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Torque Wrench Calibration services to verify and ensure the accuracy, reliability, and consistency of torque measurement tools used in industrial, automotive, and manufacturing applications.",
+            "Our calibration services evaluate torque output accuracy across various measurement ranges and operating points. These services help ensure proper fastening performance, prevent over-tightening or under-tightening, and maintain product quality, operational safety, and compliance with applicable standards."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/70bc3022-eb11-43bb-9d60-fa74e815103f.webp",
+            "alt": "Torque Wrench Calibration"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

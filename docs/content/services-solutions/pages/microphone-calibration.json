@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "microphone-calibration",
+  "title": "Microphone Calibration",
+  "seoDescription": "Mitsutama Indo Teknik provides Microphone Calibration services to verify and ensure the accuracy, sensitivity, and reliability of measurement microphones used…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Calibration",
+          "title": "Microphone Calibration",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Microphone Calibration services to verify and ensure the accuracy, sensitivity, and reliability of measurement microphones used in acoustic testing, noise monitoring, and sound analysis applications.",
+            "Our calibration services evaluate key microphone characteristics, including sensitivity, frequency response, and sound pressure level performance across various frequency ranges. These services help maintain measurement accuracy, ensure consistent acoustic test results, and support compliance with applicable international standards."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/b2884f5f-82bc-4a25-9f80-8bcfd39f2038.webp",
+            "alt": "Microphone Calibration"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

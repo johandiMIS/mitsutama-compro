@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "oscilloscope-calibration",
+  "title": "Oscilloscope Calibration",
+  "seoDescription": "Mitsutama Indo Teknik provides professional oscilloscope calibration services to ensure accurate, reliable, and consistent measurement performance.",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Calibration",
+          "title": "Oscilloscope Calibration",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides professional oscilloscope calibration services to ensure accurate, reliable, and consistent measurement performance. Our calibration service covers various types of oscilloscopes, including digital and analog oscilloscopes, helping verify their measurement accuracy and operational performance.",
+            "The calibration process includes verification of vertical accuracy, horizontal timebase accuracy, frequency response, bandwidth, rise time, trigger performance, and waveform measurements. These procedures help ensure that your oscilloscope delivers reliable results for testing, troubleshooting, research, and industrial applications."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/ebbc6c6b-4c67-4722-ba90-3dcb87c02d04.webp",
+            "alt": "Oscilloscope Calibration"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

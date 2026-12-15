@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "battery-test-calibration",
+  "title": "Battery Test Calibration",
+  "seoDescription": "Mitsutama Indo Teknik provides Battery Test Calibration services to verify and ensure the measurement accuracy, reliability, and performance of battery…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Calibration",
+          "title": "Battery Test Calibration",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Battery Test Calibration services to verify and ensure the measurement accuracy, reliability, and performance of battery testing equipment and measurement systems.",
+            "Our calibration solutions cover critical electrical parameters such as voltage, current, power, and energy measurement across battery testing applications. These services help maintain measurement accuracy, ensure consistent test results, and support quality assurance in battery research, development, and manufacturing."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/6ac016e9-7da8-4072-b83b-f48f9b81faf5.webp",
+            "alt": "Battery Test Calibration"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

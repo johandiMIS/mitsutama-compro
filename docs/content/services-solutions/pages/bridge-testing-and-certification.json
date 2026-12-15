@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "bridge-testing-and-certification",
+  "title": "Bridge Testing and Certification",
+  "seoDescription": "Mitsutama Indo Teknik provides Bridge Testing and Certification services to evaluate the structural integrity, load-bearing capacity, safety, and long-term…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Testing and Certification",
+          "title": "Bridge Testing and Certification",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Bridge Testing and Certification services to evaluate the structural integrity, load-bearing capacity, safety, and long-term performance of bridges and related infrastructure.",
+            "Our testing solutions utilize advanced sensors and data acquisition systems to monitor structural behavior under static and dynamic loading conditions. Key parameters such as strain, stress, displacement, vibration, acceleration, and deflection are measured and analyzed to support structural assessment, safety evaluation, and maintenance planning."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/90a1b7bb-d90a-4788-96c3-024077da76e0.webp",
+            "alt": "Bridge Testing and Certification"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

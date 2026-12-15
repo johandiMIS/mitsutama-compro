@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "brake-testing",
+  "title": "Brake Testing",
+  "seoDescription": "Mitsutama Indo Teknik provides Brake Testing services to evaluate and validate braking system performance under various operating conditions.",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Testing and Certification",
+          "title": "Brake Testing",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Brake Testing services to evaluate and validate braking system performance under various operating conditions.",
+            "Our testing solutions measure key parameters such as braking force, stopping distance, braking angle, deceleration, and response time. These measurements help ensure braking efficiency, safety, reliability, and compliance with performance requirements."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/2bf12aaa-e312-4293-850e-7183f316a982.webp",
+            "alt": "Brake Testing"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

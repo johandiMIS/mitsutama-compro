@@ -1,0 +1,29 @@
+{
+  "section": "services",
+  "slug": "battery-testing-and-certification",
+  "title": "Battery Testing and Certification",
+  "seoDescription": "Mitsutama Indo Teknik provides Battery Testing and Certification services to evaluate the performance, safety, reliability, and durability of battery cells…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Testing and Certification",
+          "title": "Battery Testing and Certification",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Battery Testing and Certification services to evaluate the performance, safety, reliability, and durability of battery cells, modules, and complete battery packs.",
+            "Our testing solutions cover electrical performance, charging and discharging characteristics, thermal behavior, and safety assessments under various operating conditions. These services support product development, quality assurance, and compliance with applicable international standards, particularly for Electric Vehicle (EV) and energy storage applications."
+          ],
+          "imageSide": "right"
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

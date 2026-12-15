@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "ac-dc-source-and-load-calibration",
+  "title": "AC/DC Source and Load Calibration",
+  "seoDescription": "Mitsutama Indo Teknik provides professional calibration services for AC and DC power sources and electronic loads to ensure accurate, reliable, and consistent…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Calibration",
+          "title": "AC/DC Source and Load Calibration",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides professional calibration services for AC and DC power sources and electronic loads to ensure accurate, reliable, and consistent electrical measurements. Our services cover various types of programmable power supplies, AC/DC sources, and electronic loads used in industrial, laboratory, research, and testing applications.",
+            "The calibration process includes verification of voltage, current, power, frequency, and load measurement accuracy to ensure that the equipment operates within its specified performance limits. This helps maintain measurement reliability, improve testing accuracy, and support quality assurance."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/a8dae7ef-13f2-4547-ae03-24e7ea1f6619.webp",
+            "alt": "AC/DC Source and Load Calibration"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

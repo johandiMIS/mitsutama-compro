@@ -1,0 +1,35 @@
+{
+  "section": "solutions",
+  "slug": "iec-60335-home-appliance-and-similar-electrical-appliance-standard-solution",
+  "title": "IEC 60335 Home Appliance and Similar Electrical Appliance Standard Solution",
+  "seoDescription": "IEC 60335 is the international safety standard for household and similar electrical appliances, protecting users against electrical, mechanical, thermal…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Standard Compliance",
+          "title": "IEC 60335 Home Appliance and Similar Electrical Appliance Standard Solution",
+          "paragraphs": [
+            "IEC 60335 is the international safety standard for household and similar electrical appliances, protecting users against electrical, mechanical, thermal, fire, and radiation hazards during normal operation and foreseeable misuse.",
+            "Published by the International Electrotechnical Commission, it applies to single-phase appliances rated up to 250 V and three-phase/other appliances rated up to 480 V (including commercial equipment used in shops, light industry, and farms). The standard is structured into two tiers:"
+          ],
+          "imageSide": "right"
+        }
+      },
+      {
+        "type": "RichText",
+        "props": {
+          "body": "- IEC 60335-1 (General Requirements)\n- IEC 60335-2-X (Particular Requirements)"
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

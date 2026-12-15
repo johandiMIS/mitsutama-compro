@@ -13,6 +13,10 @@ const imageHost = process.env.NEXT_PUBLIC_IMAGE_HOST?.trim();
 
 const nextConfig: NextConfig = {
   images: {
+    // Dev only: on an IPv6-only network with NAT64/DNS64, public hosts like S3 resolve to
+    // 64:ff9b::/96 addresses, which the image optimizer rejects as "private ip". Production
+    // keeps the SSRF guard on.
+    dangerouslyAllowLocalIP: process.env.NODE_ENV !== "production",
     remotePatterns: imageHost
       ? [{ protocol: "https", hostname: imageHost, pathname: "/**" }]
       : [],

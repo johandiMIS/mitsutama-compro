@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "sound-level-meter-calibration",
+  "title": "Sound Level Meter Calibration",
+  "seoDescription": "Mitsutama Indo Teknik provides Sound Level Meter Calibration services to verify and ensure the measurement accuracy, reliability, and performance of sound…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Calibration",
+          "title": "Sound Level Meter Calibration",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Sound Level Meter Calibration services to verify and ensure the measurement accuracy, reliability, and performance of sound level measurement instruments used in industrial, environmental, and occupational safety applications.",
+            "Our calibration services evaluate key acoustic parameters, including sound pressure level, frequency response, and measurement accuracy across different sound levels and frequency ranges. These services help ensure reliable noise assessments, maintain measurement consistency, and support compliance with applicable international standards."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/ab25e054-9701-4937-a28d-4f6150fd2581.webp",
+            "alt": "Sound Level Meter Calibration"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

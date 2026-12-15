@@ -1,0 +1,35 @@
+{
+  "section": "solutions",
+  "slug": "unr-100-battery-standard-solution",
+  "title": "UNR 100 Battery Standard Solution",
+  "seoDescription": "UNR100 (UNECE Regulation No.",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Standard Compliance",
+          "title": "UNR 100 Battery Standard Solution",
+          "paragraphs": [
+            "UNR100 (UNECE Regulation No. 100) is the international type-approval safety regulation governing electric powertrains and Rechargeable Electrical Energy Storage Systems (REESS) in M- and N-category electric vehicles, including passenger cars, buses, vans, and commercial trucks.",
+            "Issued by the United Nations Economic Commission for Europe (UNECE), the regulation establishes mandatory safety requirements across two core parts:"
+          ],
+          "imageSide": "right"
+        }
+      },
+      {
+        "type": "RichText",
+        "props": {
+          "body": "- Part I – Vehicle High-Voltage & Functional Safety\n- Part II – REESS (Battery Pack) Safety Testing"
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

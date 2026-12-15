@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "caliper-calibration",
+  "title": "Caliper Calibration",
+  "seoDescription": "Mitsutama Indo Teknik provides Caliper Calibration services to verify and ensure the measurement accuracy, precision, and reliability of calipers used in…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Calibration",
+          "title": "Caliper Calibration",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Caliper Calibration services to verify and ensure the measurement accuracy, precision, and reliability of calipers used in industrial, manufacturing, and quality control applications.",
+            "Our calibration services cover dimensional measurement verification across various measuring ranges and measurement points. These services help minimize measurement errors, maintain product quality, and ensure reliable inspection results in accordance with applicable metrology standards."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/834de892-e283-45b5-a676-b620f435dcd5.webp",
+            "alt": "Caliper Calibration"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

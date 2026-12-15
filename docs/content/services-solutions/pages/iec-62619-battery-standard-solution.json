@@ -1,0 +1,35 @@
+{
+  "section": "solutions",
+  "slug": "iec-62619-battery-standard-solution",
+  "title": "IEC 62619 Battery Standard Solution",
+  "seoDescription": "IEC 62619 is the international safety standard for secondary lithium cells and batteries used in industrial applications—including stationary energy storage…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Standard Compliance",
+          "title": "IEC 62619 Battery Standard Solution",
+          "paragraphs": [
+            "IEC 62619 is the international safety standard for secondary lithium cells and batteries used in industrial applications—including stationary energy storage systems (ESS), forklifts, golf carts, automated guided vehicles (AGVs), and marine equipment.",
+            "IEC 62619 addresses higher-capacity, high-power industrial battery systems through four key testing pillars:"
+          ],
+          "imageSide": "right"
+        }
+      },
+      {
+        "type": "RichText",
+        "props": {
+          "body": "- Electrical Abuse\n- Thermal Abuse & Propagation\n- Mechanical Integrity\n- Functional Safety & BMS Verification"
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

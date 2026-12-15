@@ -1,6 +1,6 @@
 # Content status
 
-Generated from the database by `docs/content/generate-content-status.mjs` on 2026-10-22. Rows are the header-menu entries, with pages nested under them (grouped by product group).
+Generated from the database by `docs/content/generate-content-status.mjs` on 2026-12-14. Rows are the header-menu entries, with pages nested under them (grouped by product group).
 
 | Status | Meaning |
 |---|---|
@@ -130,15 +130,15 @@ On a landing page the product cards come from its published child pages, so its 
 | DAC, Power Amplifier and DSP Test and Equipment | `dac-power-amplifier-and-dsp-test-and-equipment` | – | Done | 4 | 0 |
 | Audio Device Production Test and Quality Check | `audio-device-production-test-and-quality-check` | – | Done | 4 | 0 |
 | Headphone, Earbud and Smart Speaker Test | `headphone-earbud-and-smart-speaker-test` | – | Done | 6 | 0 |
-| Automotive Entertainment Test and Equipment | `automotive-entertainment-test-and-equipment` | – | Done | 5 | 0 |
+| Automotive Entertainment Test and Equipment | `automotive-entertainment-test-and-equipment` | – | Done | 9 | 0 |
 
 ### Lisun Group
 
 | Menu item | Slug | Product group | Status | Blocks | Child pages |
 |---|---|---|---|---|---|
-| Luminaire Test and Equipment | `luminaire-test-and-equipment` | – | Done | 8 | 0 |
-| Home Appliance Test and Equipment | `home-appliance-test-and-equipment` | – | Done | 4 | 0 |
-| Cable and Wire Test and Equipment | `cable-and-wire-test-and-equipment` | – | Done | 12 | 0 |
+| Luminaire Test and Equipment | `luminaire-test-and-equipment` | – | Done | 2 | 0 |
+| Home Appliance Test and Equipment | `home-appliance-test-and-equipment` | – | Done | 2 | 0 |
+| Cable and Wire Test and Equipment | `cable-and-wire-test-and-equipment` | – | Done | 2 | 0 |
 
 ## Services
 
@@ -146,28 +146,28 @@ On a landing page the product cards come from its published child pages, so its 
 
 | Menu item | Slug | Product group | Status | Blocks | Child pages |
 |---|---|---|---|---|---|
-| Dyno Testing | `dyno-testing` | – | Not started | 0 | 0 |
-| Brake Testing | `brake-testing` | – | Not started | 0 | 0 |
-| PV Testing and Certification | `pv-testing-and-certification` | – | Not started | 0 | 0 |
-| Battery Testing and Certification | `battery-testing-and-certification` | – | Not started | 0 | 0 |
-| Aero Dynamic Testing and Certification | `aero-dynamic-testing-and-certification` | – | Not started | 0 | 0 |
-| Bridge Testing and Certification | `bridge-testing-and-certification` | – | Not started | 0 | 0 |
+| Dyno Testing | `dyno-testing` | – | Done | 2 | 0 |
+| Brake Testing | `brake-testing` | – | Done | 2 | 0 |
+| PV Testing and Certification | `pv-testing-and-certification` | – | Done | 2 | 0 |
+| Battery Testing and Certification | `battery-testing-and-certification` | – | Done | 2 | 0 |
+| Aero Dynamic Testing and Certification | `aero-dynamic-testing-and-certification` | – | Done | 2 | 0 |
+| Bridge Testing and Certification | `bridge-testing-and-certification` | – | Done | 2 | 0 |
 
 ### Calibration
 
 | Menu item | Slug | Product group | Status | Blocks | Child pages |
 |---|---|---|---|---|---|
-| EVSE Calibration | `evse-calibration` | – | Not started | 0 | 0 |
-| Battery Test Calibration | `battery-test-calibration` | – | Not started | 0 | 0 |
-| Caliper Calibration | `caliper-calibration` | – | Not started | 0 | 0 |
-| Torque Wrench Calibration | `torque-wrench-calibration` | – | Not started | 0 | 0 |
-| Environmental Chamber Calibration | `environmental-chamber-calibration` | – | Not started | 0 | 0 |
-| Shaker Calibration | `shaker-calibration` | – | Not started | 0 | 0 |
-| Sound Level Meter Calibration | `sound-level-meter-calibration` | – | Not started | 0 | 0 |
-| Microphone Calibration | `microphone-calibration` | – | Not started | 0 | 0 |
-| Audio Analyzer Calibration | `audio-analyzer-calibration` | – | Not started | 0 | 0 |
-| Oscilloscope Calibration | `oscilloscope-calibration` | – | Not started | 0 | 0 |
-| AC/DC Source and Load Calibration | `ac-dc-source-and-load-calibration` | – | Not started | 0 | 0 |
+| EVSE Calibration | `evse-calibration` | – | Done | 2 | 0 |
+| Battery Test Calibration | `battery-test-calibration` | – | Done | 2 | 0 |
+| Caliper Calibration | `caliper-calibration` | – | Done | 2 | 0 |
+| Torque Wrench Calibration | `torque-wrench-calibration` | – | Done | 2 | 0 |
+| Environmental Chamber Calibration | `environmental-chamber-calibration` | – | Done | 2 | 0 |
+| Shaker Calibration | `shaker-calibration` | – | Done | 2 | 0 |
+| Sound Level Meter Calibration | `sound-level-meter-calibration` | – | Done | 2 | 0 |
+| Microphone Calibration | `microphone-calibration` | – | Done | 2 | 0 |
+| Audio Analyzer Calibration | `audio-analyzer-calibration` | – | Done | 2 | 0 |
+| Oscilloscope Calibration | `oscilloscope-calibration` | – | Done | 2 | 0 |
+| AC/DC Source and Load Calibration | `ac-dc-source-and-load-calibration` | – | Done | 2 | 0 |
 
 ## Solutions
 
@@ -175,20 +175,20 @@ On a landing page the product cards come from its published child pages, so its 
 
 | Menu item | Slug | Product group | Status | Blocks | Child pages |
 |---|---|---|---|---|---|
-| IEC 62133 Battery Standard Solution | `iec-62133-battery-standard-solution` | – | Not started | 0 | 0 |
-| IEC 62619 Battery Standard Solution | `iec-62619-battery-standard-solution` | – | Not started | 0 | 0 |
-| UN 38.3 Battery Standard Solution | `un-38-3-battery-standard-solution` | – | Not started | 0 | 0 |
-| UNR 136 Battery Standard Solution | `unr-136-battery-standard-solution` | – | Not started | 0 | 0 |
-| UNR 100 Battery Standard Solution | `unr-100-battery-standard-solution` | – | Not started | 0 | 0 |
-| IEC 61215 Photovoltaic (PV) Standard Solution | `iec-61215-photovoltaic-pv-standard-solution` | – | Not started | 0 | 0 |
-| IEC 61730 Photovoltaic (PV) Standard Solution | `iec-61730-photovoltaic-pv-standard-solution` | – | Not started | 0 | 0 |
-| IEC 60335 Home Appliance and Similar Electrical Appliance Standard Solution | `iec-60335-home-appliance-and-similar-electrical-appliance-standard-solution` | – | Not started | 0 | 0 |
-| IEC 60598 Luminaire Standard Solution | `iec-60598-luminaire-standard-solution` | – | Not started | 0 | 0 |
+| IEC 62133 Battery Standard Solution | `iec-62133-battery-standard-solution` | – | Done | 3 | 0 |
+| IEC 62619 Battery Standard Solution | `iec-62619-battery-standard-solution` | – | Done | 3 | 0 |
+| UN 38.3 Battery Standard Solution | `un-38-3-battery-standard-solution` | – | Done | 3 | 0 |
+| UNR 136 Battery Standard Solution | `unr-136-battery-standard-solution` | – | Done | 3 | 0 |
+| UNR 100 Battery Standard Solution | `unr-100-battery-standard-solution` | – | Done | 3 | 0 |
+| IEC 61215 Photovoltaic (PV) Standard Solution | `iec-61215-photovoltaic-pv-standard-solution` | – | Done | 3 | 0 |
+| IEC 61730 Photovoltaic (PV) Standard Solution | `iec-61730-photovoltaic-pv-standard-solution` | – | Done | 3 | 0 |
+| IEC 60335 Home Appliance and Similar Electrical Appliance Standard Solution | `iec-60335-home-appliance-and-similar-electrical-appliance-standard-solution` | – | Done | 3 | 0 |
+| IEC 60598 Luminaire Standard Solution | `iec-60598-luminaire-standard-solution` | – | Done | 3 | 0 |
 
 ## Summary
 
 | Section | Not started | Need content | In progress | Ready for publish | Done |
 |---|---|---|---|---|---|
 | Products | 0 | 0 | 0 | 0 | 101 |
-| Services | 17 | 0 | 0 | 0 | 0 |
-| Solutions | 9 | 0 | 0 | 0 | 0 |
+| Services | 0 | 0 | 0 | 0 | 17 |
+| Solutions | 0 | 0 | 0 | 0 | 9 |

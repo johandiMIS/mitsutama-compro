@@ -1,0 +1,35 @@
+{
+  "section": "solutions",
+  "slug": "iec-61215-photovoltaic-pv-standard-solution",
+  "title": "IEC 61215 Photovoltaic (PV) Standard Solution",
+  "seoDescription": "IEC 61215 is the international standard for the design qualification and type approval of terrestrial photovoltaic (PV) modules, verifying their long-term…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Standard Compliance",
+          "title": "IEC 61215 Photovoltaic (PV) Standard Solution",
+          "paragraphs": [
+            "IEC 61215 is the international standard for the design qualification and type approval of terrestrial photovoltaic (PV) modules, verifying their long-term durability and reliability in open-air climates.",
+            "Published by the International Electrotechnical Commission, the standard covers both crystalline-silicon and thin-film flat-plate solar modules—focusing strictly on performance and environmental endurance rather than electrical safety."
+          ],
+          "imageSide": "right"
+        }
+      },
+      {
+        "type": "RichText",
+        "props": {
+          "body": "- Climatic & Thermal Stress\n- Solar & Electrical Degradation\n- Mechanical Load & Impact\n- Electrical & Insulation Verification"
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

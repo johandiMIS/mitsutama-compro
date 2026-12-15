@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "aero-dynamic-testing-and-certification",
+  "title": "Aero Dynamic Testing and Certification",
+  "seoDescription": "Mitsutama Indo Teknik provides Aerodynamic Testing and Certification services to evaluate airflow characteristics, aerodynamic performance, and system…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Testing and Certification",
+          "title": "Aero Dynamic Testing and Certification",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Aerodynamic Testing and Certification services to evaluate airflow characteristics, aerodynamic performance, and system efficiency under controlled testing conditions.",
+            "Our testing solutions support the measurement and analysis of airflow velocity, air pressure, drag force, lift force, and aerodynamic behavior. These services help engineers, manufacturers, and research institutions validate product designs, optimize performance, and ensure compliance with applicable industry standards."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/6a4fc1c0-1525-4d46-b6b2-74ba0758984b.webp",
+            "alt": "Aero Dynamic Testing and Certification"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

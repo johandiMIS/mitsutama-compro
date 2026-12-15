@@ -1,0 +1,35 @@
+{
+  "section": "solutions",
+  "slug": "iec-60598-luminaire-standard-solution",
+  "title": "IEC 60598 Luminaire Standard Solution",
+  "seoDescription": "IEC 60598 is the international safety standard for luminaires (lighting fixtures) operating on electrical supply voltages up to 1,000 V, ensuring they protect…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Standard Compliance",
+          "title": "IEC 60598 Luminaire Standard Solution",
+          "paragraphs": [
+            "IEC 60598 is the international safety standard for luminaires (lighting fixtures) operating on electrical supply voltages up to 1,000 V, ensuring they protect users against electrical shock, fire, thermal hazards, and mechanical failure.",
+            "Published by the International Electrotechnical Commission, it applies to indoor, outdoor, and specialized lighting products (including LED, fluorescent, and HID fixtures) and is organized into two main parts:"
+          ],
+          "imageSide": "right"
+        }
+      },
+      {
+        "type": "RichText",
+        "props": {
+          "body": "- **IEC 60598-1 (General Requirements and Tests):** Covers foundational safety criteria across all luminaires—including classification by protection against electric shock (Class I, II, and III), ingress protection (IP dust and moisture ratings), internal and external wiring, earthing provisions, creepage and clearance distances, thermal endurance, resistance to heat/fire (glow-wire and ball-pressure tests), and insulation resistance/electric strength (hipot) testing.\n- **IEC 60598-2-X (Particular Requirements):** Dozens of application-specific sub-standards that tailor Part 1 to distinct luminaire types—such as IEC 60598-2-1 (fixed general-purpose luminaires), IEC 60598-2-2 (recessed luminaires), IEC 60598-2-3 (road and street lighting), IEC 60598-2-5 (floodlights), and IEC 60598-2-22 (emergency lighting)."
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

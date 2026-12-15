@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "shaker-calibration",
+  "title": "Shaker Calibration",
+  "seoDescription": "Mitsutama Indo Teknik provides Shaker Calibration services to verify and ensure the accuracy, performance, and reliability of vibration testing systems used…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Calibration",
+          "title": "Shaker Calibration",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides Shaker Calibration services to verify and ensure the accuracy, performance, and reliability of vibration testing systems used in industrial, automotive, aerospace, and research applications.",
+            "Our calibration services evaluate critical vibration parameters, including acceleration, displacement, velocity, frequency, and vibration amplitude. These services help ensure accurate test conditions, consistent measurement results, and reliable vibration testing performance in accordance with applicable international standards."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/6e7d3c37-1ecf-49ec-a2d6-101e9da16624.webp",
+            "alt": "Shaker Calibration"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}

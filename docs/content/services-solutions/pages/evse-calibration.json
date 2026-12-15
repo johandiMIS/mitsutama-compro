@@ -1,0 +1,33 @@
+{
+  "section": "services",
+  "slug": "evse-calibration",
+  "title": "EVSE Calibration",
+  "seoDescription": "Mitsutama Indo Teknik provides EVSE Calibration services to verify the measurement accuracy, electrical performance, and operational reliability of Electric…",
+  "data": {
+    "root": {
+      "props": {}
+    },
+    "content": [
+      {
+        "type": "ProductIntro",
+        "props": {
+          "tagline": "Calibration",
+          "title": "EVSE Calibration",
+          "paragraphs": [
+            "Mitsutama Indo Teknik provides EVSE Calibration services to verify the measurement accuracy, electrical performance, and operational reliability of Electric Vehicle (EV) charging equipment.",
+            "Our calibration solutions focus on evaluating critical electrical parameters such as voltage, current, power, energy consumption, and charging efficiency. These services help ensure measurement accuracy, reliable charging performance, and compliance with applicable industry standards."
+          ],
+          "imageSide": "right",
+          "image": {
+            "url": "https://mitsutama-compro.s3.ap-southeast-1.amazonaws.com/media/8f960101-23b7-484f-ad96-3e10ec774238.webp",
+            "alt": "EVSE Calibration"
+          }
+        }
+      },
+      {
+        "type": "ContactCta",
+        "props": {}
+      }
+    ]
+  }
+}
