@@ -15,7 +15,7 @@
           "title": "IEC 61215 Photovoltaic (PV) Standard Solution",
           "paragraphs": [
             "IEC 61215 is the international standard for the design qualification and type approval of terrestrial photovoltaic (PV) modules, verifying their long-term durability and reliability in open-air climates.",
-            "Published by the International Electrotechnical Commission, the standard covers both crystalline-silicon and thin-film flat-plate solar modules—focusing strictly on performance and environmental endurance rather than electrical safety."
+            "To earn certification, modules must pass a sequence of accelerated stress tests:"
           ],
           "imageSide": "right"
         }
@@ -23,7 +23,7 @@
       {
         "type": "RichText",
         "props": {
-          "body": "- Climatic & Thermal Stress\n- Solar & Electrical Degradation\n- Mechanical Load & Impact\n- Electrical & Insulation Verification"
+          "body": "- **Climatic & Thermal Stress.** Subjects modules to 200 thermal cycles (-40 °C to +85 °C), 1,000 hours of damp heat (85 °C at 85% relative humidity), and 10 humidity-freeze cycles to detect solder-joint fatigue, delamination, and moisture ingress.\n- **Solar & Electrical Degradation.** Evaluates ultraviolet (UV) preconditioning, outdoor exposure, hot-spot endurance, and potential-induced degradation (PID) to ensure cell materials and encapsulants resist sunlight and high-voltage stress.\n- **Mechanical Load & Impact.** Applies static and cyclic front/rear pressure loads (typically 2,400 Pa for wind and up to 5,400 Pa for heavy snow) alongside high-velocity hail impact tests (25 mm ice balls at 23 m/s) to confirm structural integrity.\n- **Electrical & Insulation Verification.** Measures maximum power output at Standard Test Conditions (STC), temperature coefficients, and wet leakage current before and after stress sequences."
         }
       },
       {

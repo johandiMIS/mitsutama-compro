@@ -92,10 +92,14 @@ def paragraphs(text):
 
 
 def bullet_md(line):
-    """'• Label: rest' -> '- **Label:** rest'; plain bullets stay plain."""
+    """'• Label: rest' -> '- **Label:** rest', '• Short Label. Rest' -> '- **Short Label.** Rest';
+    plain bullets stay plain."""
     item = line.lstrip("•").strip()
     m = re.match(r"^([^:]{3,80}):\s+(.+)$", item)
-    return f"- **{m.group(1)}:** {m.group(2)}" if m else f"- {item}"
+    if m:
+        return f"- **{m.group(1)}:** {m.group(2)}"
+    m = re.match(r"^([A-Z][^.:]{2,40})\.\s+([A-Z].+)$", item)
+    return f"- **{m.group(1)}.** {m.group(2)}" if m else f"- {item}"
 
 
 def service_page(s, urls):

@@ -15,7 +15,7 @@
           "title": "IEC 61730 Photovoltaic (PV) Standard Solution",
           "paragraphs": [
             "IEC 61730 is the international safety qualification standard for photovoltaic (PV) modules, designed to prevent electrical shock, fire hazards, and personal injury caused by mechanical or environmental stresses over a module's operating lifetime.",
-            "IEC 61730 focuses strictly on fundamental construction and operational safety. Divided into two complementary parts, the standard requires modules to pass strict design and testing checks:"
+            "While IEC 61215 evaluates a solar module's long-term performance and durability, IEC 61730 focuses strictly on fundamental construction and operational safety. Divided into two complementary parts, the standard requires modules to pass strict design and testing checks:"
           ],
           "imageSide": "right"
         }
@@ -23,7 +23,7 @@
       {
         "type": "RichText",
         "props": {
-          "body": "- IEC 61730-1 (Requirements for Construction)\n- IEC 61730-2 (Requirements for Testing)"
+          "body": "- **IEC 61730-1 (Requirements for Construction):** Establishes rules for material selection, creepage and clearance distances, insulation thickness, junction box protection, and flame-spread ratings based on the module's Protection Class (Class 0, Class II, or Class III).\n- **IEC 61730-2 (Requirements for Testing):** Subjects modules to a sequence of accelerated electrical, thermal, and mechanical safety tests—including impulse voltage, dielectric withstand (hipot), ground continuity, wet leakage current, bypass diode thermal testing, hot-spot endurance, module breakage, and fire resistance tests."
         }
       },
       {
